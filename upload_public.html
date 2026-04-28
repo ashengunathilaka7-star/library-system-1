@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Upload New Note</title>
+    <link rel="stylesheet" href="css/upload_public.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav-container">
+        <a class="brand" href="home.html">NoteShare</a>
+
+        <nav class="nav-links">
+          <a class="nav-item active" href="about.html" target="_blank">About</a>
+
+          <a class="nav-item login" href="login.html">Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="upload-box">
+      <h2>📤 Upload New Note</h2>
+      <p>Select your O/L or A/L notes</p>
+
+      <input type="file" id="noteFile" accept=".pdf,.jpg,.png,.docx" />
+      <input
+        type="text"
+        id="noteTitle"
+        placeholder="Note Title (e.g. Bio Lesson 1)"
+      />
+
+      <select id="noteCategory">
+        <option value="">Select Category</option>
+        <option value="O/L Notes">O/L Notes</option>
+        <option value="A/L Notes">A/L Notes</option>
+      </select>
+
+      <button class="submit-btn" id="uploadBtn" onclick="publishNote()">
+        Publish to Public
+      </button>
+      <a href="public vault.html" class="cancel-link">Cancel</a>
+    </div>
+
+    <script src="JS/upload.js"></script>
+  </body>
+</html>

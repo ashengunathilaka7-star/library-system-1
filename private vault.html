@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Private Vault</title>
+    <link rel="stylesheet" href="css/private vault.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="nav-container">
+        <a class="brand" href="home.html">NoteShare</a>
+        <nav class="nav-links">
+          <a class="nav-item" href="about.html">About</a>
+          <a class="nav-item" href="public vault.html">Public Notes</a>
+          <a
+            class="nav-item logout-btn"
+            href="#"
+            onclick="
+              logout();
+              return false;
+            "
+            >Logout</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <div class="feed-header">
+      <div class="welcome-wrap">
+        <span class="vault-icon">📒</span>
+        <div>
+          <h1>Your Personal Notes</h1>
+          <p class="welcome-text">
+            Welcome back, <span id="userName">Student</span>
+          </p>
+        </div>
+      </div>
+      <p class="upload-desc">
+        Upload PDF, images, or Word files. Only you can see these.
+      </p>
+      <div class="upload-zone">
+        <input
+          type="file"
+          id="fileInput"
+          accept=".pdf,.jpg,.png,.docx"
+          class="file-input"
+        />
+        <button type="button" class="upload-btn" onclick="addNote()">
+          ➕ Upload File
+        </button>
+      </div>
+    </div>
+
+    <div class="feed-container" id="vault"></div>
+    <div id="emptyState" class="empty-state" style="display: none">
+      <p class="empty-icon">📭</p>
+      <p>No notes yet. Upload your first file above.</p>
+    </div>
+
+    <script src="JS/private-vault.js"></script>
+  </body>
+</html>

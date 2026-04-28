@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NoteShare | Home</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/home.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav-container">
+        <a class="brand" href="home.html">NoteShare</a>
+
+        <nav class="nav-links">
+          <a class="nav-item active" href="about.html">About</a>
+
+          <a class="nav-item login" href="login.html">Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="quote">
+        <p class="textquote">
+          <b>
+            “Secure your knowledge.<br />
+            Share your wisdom.<br />
+            Learn privately, grow together publicly.”
+          </b>
+        </p>
+      </section>
+
+      <section class="cards">
+        <!-- Private Vault -->
+        <div class="card">
+          <h2>🔒 Private Vault</h2>
+          <p>
+            Your personal study notes. Only you can see these. Save lessons,
+            summaries, and important study content safely.
+          </p>
+          <a class="btn btn-purple" href="login.html">Visit My Account</a>
+        </div>
+
+        <!-- Public Feed -->
+        <div class="card">
+          <h2>🌍 Public Feed</h2>
+          <p>
+            Share your notes with other students or browse public notes. Learn
+            faster by seeing what others have uploaded.
+          </p>
+          <a class="btn btn-green" href="public vault.html">Upload to Public</a>
+        </div>
+      </section>
+
+      <section class="quote-gallery">
+        <!-- Row 1 (Image Left, Text Right) -->
+        <div class="qrow reveal">
+          <div class="qimg">
+            <img src="img/img1.jpg.jpeg" alt="Books image 1" />
+          </div>
+          <div class="qtext">
+            <h3>Save books today, learn tomorrow.</h3>
+            <p>Keep your notes and books safe for future revision.</p>
+          </div>
+        </div>
+
+        <!-- Row 2 (Image Right, Text Left) -->
+        <div class="qrow qrow-reverse reveal">
+          <div class="qimg">
+            <img src="img/img2.jpeg" alt="Books image 2" />
+          </div>
+          <div class="qtext">
+            <h3>Books preserved, wisdom never lost.</h3>
+            <p>Digital storage helps you recover anytime.</p>
+          </div>
+        </div>
+
+        <!-- Row 3 (Image Left, Text Right) -->
+        <div class="qrow reveal">
+          <div class="qimg">
+            <img src="img/img3.avif" alt="Books image 3" />
+          </div>
+          <div class="qtext">
+            <h3>Preserve pages, protect your future.</h3>
+            <p>Share public notes and support other students.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-top">
+        <!-- PHONE -->
+        <div class="footer-box">
+          <h4>PHONE</h4>
+          <p>+94 76 144 0392</p>
+
+          <!-- WhatsApp -->
+          <a
+            class="whatsapp-link"
+            href="https://wa.me/94761440392"
+            target="_blank"
+          >
+            <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+          </a>
+        </div>
+
+        <!-- ADDRESS -->
+        <div class="footer-box">
+          <h4>ADDRESS</h4>
+          <p>
+            Uva Wellassa University of Sri Lanka,<br />
+            Passara Road, Badulla, Sri Lanka
+          </p>
+
+          <!-- Social icons -->
+          <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <!-- EMAIL -->
+        <div class="footer-box">
+          <h4>E-MAIL</h4>
+          <p>info@noteshare.lk</p>
+        </div>
+      </div>
+
+      <hr />
+
+      <p class="copyright">© 2026 NoteShare. All rights reserved.</p>
+    </footer>
+
+    <script src="JS/animation.js"></script>
+  </body>
+</html>

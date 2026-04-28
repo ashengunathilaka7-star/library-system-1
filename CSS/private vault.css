@@ -1,0 +1,269 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  background-color: #f0f2f5;
+  background-image: url("../img/bg2.avif");
+  background-size: cover;
+  background-position: center;
+}
+
+.site-header {
+  background: #ffffff;
+  border-bottom: 1px solid #eaeaea;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-size: 26px;
+  font-weight: 800;
+  text-decoration: none;
+  color: #111;
+}
+
+.nav-links {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+}
+
+.nav-item {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px 12px;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.nav-item:hover {
+  background: #f3f3f3;
+}
+
+.nav-item.active {
+  background: #f1f1f1;
+  color: #111;
+}
+
+.nav-item.login {
+  background: #111;
+  color: #fff;
+}
+
+.nav-item.login:hover {
+  opacity: 0.9;
+}
+
+.nav-item.logout-btn {
+  background: #b61a09;
+  color: #fff;
+}
+
+.nav-item.logout-btn:hover {
+  background: #8f1507;
+  color: #fff;
+}
+
+.feed-header {
+  max-width: 720px;
+  width: 100%;
+  margin: 50px auto 30px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 35px 40px;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  border-top: 4px solid rgba(147, 110, 8, 0.9);
+}
+
+.welcome-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.vault-icon {
+  font-size: 48px;
+}
+
+.feed-header h1 {
+  margin: 0 0 4px;
+  font-size: 26px;
+  color: #2c3e50;
+}
+
+.welcome-text {
+  margin: 0;
+  font-size: 15px;
+  color: #7f8c8d;
+}
+
+.upload-desc {
+  margin: 0 0 20px;
+  font-size: 14px;
+  color: #666;
+}
+
+.upload-zone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.file-input {
+  padding: 8px;
+  font-size: 14px;
+  border: 1px dashed #ccc;
+  border-radius: 10px;
+  background: #fafafa;
+  max-width: 100%;
+}
+
+.upload-btn {
+  background-color: rgba(147, 110, 8, 0.9);
+  color: white;
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.upload-btn:hover {
+  background-color: #8b6910;
+}
+
+.feed-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  padding: 30px 20px 50px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.empty-state {
+  max-width: 400px;
+  margin: 0 auto 50px;
+  padding: 40px 30px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.empty-state .empty-icon {
+  font-size: 56px;
+  margin: 0 0 12px;
+}
+
+.empty-state p:last-child {
+  margin: 0;
+  color: #666;
+  font-size: 16px;
+}
+
+.note-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.note-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.note-icon {
+  height: 100px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 44px;
+}
+
+.note-info {
+  padding: 20px;
+}
+
+.note-title {
+  margin: 10px 0;
+  color: #2c3e50;
+  font-size: 18px;
+}
+
+.note-info .private-label {
+  font-size: 13px;
+  color: #7f8c8d;
+}
+
+.file-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.file-actions button {
+  flex: 1;
+  padding: 8px;
+  font-size: 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.file-actions button:first-child {
+  background: #887003;
+}
+
+.file-actions button:last-child {
+  background: #b61a09;
+  color: rgb(229, 226, 226);
+}
+
+.view-btn {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  background: rgba(147, 110, 8, 0.9);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.view-btn:hover {
+  background: #8b6910;
+}
+
+@media (max-width: 600px) {
+  .welcome-wrap {
+    flex-direction: column;
+  }
+  .feed-header {
+    padding: 25px 20px;
+  }
+}

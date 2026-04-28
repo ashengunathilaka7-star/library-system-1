@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background-image: url("../img/bg2.avif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box {
+  background: white;
+  width: 380px;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.box h2 {
+  margin-bottom: 10px;
+}
+
+.box input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.box button {
+  width: 100%;
+  padding: 12px;
+  background: #c7a911;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.box button:hover {
+  background: #b8930c;
+}
+
+.box a {
+  color: #af9107;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.box .sign-in-p {
+  margin-top: 15px;
+}
